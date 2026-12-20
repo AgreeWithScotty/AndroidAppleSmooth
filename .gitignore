@@ -63,3 +63,10 @@ __pycache__/
 # Intentionally tracked builds
 !dist/*.apk
 !packages/android-tv/**/*.apk
+
+# Local credentials and dependencies
+.env*
+*.p8
+*.pem
+signing.properties
+node_modules/

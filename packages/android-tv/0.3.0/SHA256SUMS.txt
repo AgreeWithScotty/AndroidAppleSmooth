@@ -1,0 +1,2 @@
+aacc6eb92d17948cf3205b5553f3e15add0623b7360db0d416d101b0901e7632  SmoothApplePlus-0.3.0-tv-test.apk
+9b8f4d46f3cd602630801ea090203db5aad6fac461fbf58db0c7419b29123f21  SmoothApplePlus-0.3.0-source.zip
