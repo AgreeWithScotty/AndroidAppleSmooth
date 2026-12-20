@@ -1,4 +1,4 @@
-# Android Apple Smooth
+# Smooth Apple+
 
 Native Android TV and Google TV app for Apple TV, version 0.1.0. Built for the onn 4K Google TV box and its remote.
 
@@ -8,7 +8,7 @@ The app browses Apple’s public TV catalog: Home, TV Shows, Movies, Collections
 
 ## Sign in and watch
 
-1. Open **Android Apple Smooth**. The first launch shows the TV sign-in screen.
+1. Open **Smooth Apple+**. The first launch shows the TV sign-in screen.
 2. Choose **Continue on this TV**. The session stays on this installation and later launches open Home directly.
 3. Browse with the D-pad. OK opens a title. Back returns and restores focus.
 4. **Play trailer** starts a public preview when Apple publishes one. Audio, subtitles, and seek are on the player.
@@ -47,7 +47,7 @@ These release URLs stay empty until **Update repository** publishes an APK. Comm
 2. Open Downloader.
 3. Enter the test URL or the public URL above and start the download.
 4. When the APK finishes, install it. If Android asks, allow Downloader to install unknown apps, then install again.
-5. Open **Android Apple Smooth** from the app list.
+5. Open **Smooth Apple+** from the app list.
 
 ## Actions
 

@@ -1,1 +1,1 @@
-429dc1089731bb06365340db6d5fb1ee4efcf8c052abcdf05688d8de0231fae8  AndroidAppleSmooth-0.1.0-tv-private.apk
+83383544c5bbdf7b70907b91a558987ecc07d12fa2c268ef4524b90ea87364f0  AndroidAppleSmooth-0.1.0-tv-private.apk
